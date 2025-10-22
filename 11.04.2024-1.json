@@ -1,0 +1,25 @@
+{
+    "name": "Lori Hardy",
+    "age": 112,
+    "address": {
+        "street": "Anne Centers",
+        "city": "Codyside",
+        "state": "Minnesota",
+        "zip": "54059"
+    },
+    "contact": {
+        "phone": "(256)300-3999x759",
+        "servicePhone": "800557186"
+    },
+    "birthday": "1913-14-11",
+    "ip": "83.43.195.82",
+    "foo": "bar",
+    "profile": {
+        "about": "Down miss foot us attorney. Anything young boy benefit there policy able.\nNumber support anyone well. Key question phone be local plant or.",
+        "bio": "Away child foot. Agent between charge day describe. Plant up around their bad analysis with.\nAccording after hold true five. Recognize our follow election gas."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
