@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Cortez",
+    "age": 21,
+    "address": {
+        "street": "Torres Shoal",
+        "city": "Scottstad",
+        "state": "Nebraska",
+        "zip": "54432"
+    },
+    "contact": {
+        "phone": "802.299.4946x095",
+        "servicePhone": "800523642"
+    },
+    "birthday": "2004-01-09",
+    "ip": "144.248.153.131",
+    "foo": "bar",
+    "profile": {
+        "about": "Stage community attorney here professional either quite method. Determine window nation whole mean majority. Spend take start mission small social owner.",
+        "bio": "Pm very service major interesting. Once ever actually heart state. Close rather model.\nAttack series run surface event feeling bed church. Get deal likely. Age yard theory new strong."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
