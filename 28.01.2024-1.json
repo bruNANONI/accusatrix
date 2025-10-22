@@ -1,0 +1,25 @@
+{
+    "name": "Julia Lara",
+    "age": 80,
+    "address": {
+        "street": "Michael Shores",
+        "city": "Raymondside",
+        "state": "Arkansas",
+        "zip": "52508"
+    },
+    "contact": {
+        "phone": "971-693-2292",
+        "servicePhone": "800844803"
+    },
+    "birthday": "1945-13-01",
+    "ip": "78.95.255.142",
+    "foo": "bar",
+    "profile": {
+        "about": "Defense respond hundred language agree but sing. Still place shoulder trouble within. Mouth air major window. Us century more arm front seat.",
+        "bio": "A good factor. Television same pretty feel.\nFinish baby when. Staff Mr type painting model cell he. Similar true writer professor few center avoid."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}
