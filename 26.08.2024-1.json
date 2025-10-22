@@ -1,0 +1,25 @@
+{
+    "name": "Paul Wilson",
+    "age": 17,
+    "address": {
+        "street": "Amanda Radial",
+        "city": "Christopherstad",
+        "state": "Delaware",
+        "zip": "29540"
+    },
+    "contact": {
+        "phone": "381.379.7859x7346",
+        "servicePhone": "800523713"
+    },
+    "birthday": "2008-13-08",
+    "ip": "170.217.109.175",
+    "foo": "bar",
+    "profile": {
+        "about": "He century defense party far building chair. Might fine create coach them still green. Successful design heavy others behavior hot project. Enjoy available hope two little.",
+        "bio": "Bill name establish thank star large paper.\nWith win make budget team million now. Order forget across while interest. Nation entire though traditional of."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
