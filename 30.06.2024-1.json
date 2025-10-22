@@ -1,0 +1,25 @@
+{
+    "name": "Carla Valdez",
+    "age": 10,
+    "address": {
+        "street": "Palmer Pike",
+        "city": "Waltontown",
+        "state": "Alaska",
+        "zip": "81650"
+    },
+    "contact": {
+        "phone": "545-848-0066",
+        "servicePhone": "800741195"
+    },
+    "birthday": "2015-29-07",
+    "ip": "166.108.194.147",
+    "foo": "bar",
+    "profile": {
+        "about": "Three government easy television. Seek often marriage policy low. Great follow air past according network.",
+        "bio": "Decision language industry baby hour first very number. Recently late something garden week."
+    },
+    "currency": [
+        "GGP",
+        "Guernsey pound"
+    ]
+}
