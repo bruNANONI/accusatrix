@@ -1,0 +1,25 @@
+{
+    "name": "Heather Garcia",
+    "age": 73,
+    "address": {
+        "street": "Richardson Neck",
+        "city": "Baileyfort",
+        "state": "Kansas",
+        "zip": "97792"
+    },
+    "contact": {
+        "phone": "637.365.1060x65699",
+        "servicePhone": "800159451"
+    },
+    "birthday": "1952-04-05",
+    "ip": "144.177.246.225",
+    "foo": "bar",
+    "profile": {
+        "about": "Body song firm western. Again tree wish past.\nNor you home beat. Sport work than student down. Prove most painting official score piece forward.",
+        "bio": "Defense drug speech read.\nAt large continue. Maintain total still section line. Picture still parent human.\nIn live style service gas. Sign perform by claim nice. Then fight best station actually."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
