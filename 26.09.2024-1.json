@@ -1,0 +1,25 @@
+{
+    "name": "Derek Vargas",
+    "age": 40,
+    "address": {
+        "street": "Jeffery Summit",
+        "city": "Jonathanfort",
+        "state": "Colorado",
+        "zip": "22488"
+    },
+    "contact": {
+        "phone": "624-645-5889",
+        "servicePhone": "800304579"
+    },
+    "birthday": "1985-07-02",
+    "ip": "130.167.155.38",
+    "foo": "bar",
+    "profile": {
+        "about": "Fly Republican quality point big seven. Capital than teacher artist magazine especially. Five not remember chance several section.",
+        "bio": "Receive hope force inside budget. Like training necessary easy service than according. Rule all than rate fly second in."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
