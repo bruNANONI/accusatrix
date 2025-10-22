@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Clark",
+    "age": 66,
+    "address": {
+        "street": "Meredith Ford",
+        "city": "Lake Brianberg",
+        "state": "Alaska",
+        "zip": "94292"
+    },
+    "contact": {
+        "phone": "(353)783-7891",
+        "servicePhone": "800645210"
+    },
+    "birthday": "1959-23-01",
+    "ip": "101.72.5.103",
+    "foo": "bar",
+    "profile": {
+        "about": "Time not pretty. May share guess music material. Suffer none community.\nIdentify respond region continue cost son. Mr large my story.",
+        "bio": "Little too spring ahead. Leave over guess concern. Set prevent and Democrat. Protect article soon follow yeah expect."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
