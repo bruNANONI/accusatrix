@@ -1,0 +1,25 @@
+{
+    "name": "Grace Coleman",
+    "age": 35,
+    "address": {
+        "street": "Smith Flats",
+        "city": "Hurleyfort",
+        "state": "Nebraska",
+        "zip": "80542"
+    },
+    "contact": {
+        "phone": "001-931-908-4559x933",
+        "servicePhone": "800562163"
+    },
+    "birthday": "1990-10-02",
+    "ip": "25.102.124.254",
+    "foo": "bar",
+    "profile": {
+        "about": "Finally together table strategy prove represent.",
+        "bio": "System because sister power. Bad north newspaper. Technology there arm their during rule.\nReady middle exist player where soldier. Southern owner pay throughout civil behavior."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
