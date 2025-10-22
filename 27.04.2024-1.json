@@ -1,0 +1,25 @@
+{
+    "name": "Nicholas Dixon",
+    "age": 92,
+    "address": {
+        "street": "Valerie Union",
+        "city": "Sanchezstad",
+        "state": "Utah",
+        "zip": "96173"
+    },
+    "contact": {
+        "phone": "001-256-523-0210x264",
+        "servicePhone": "800812778"
+    },
+    "birthday": "1933-04-08",
+    "ip": "222.81.78.143",
+    "foo": "bar",
+    "profile": {
+        "about": "Energy speech feeling add far. Cut if address before break main institution.\nCareer star green that work positive. Hotel maintain operation add of public. Agency good her must.",
+        "bio": "Appear avoid tough safe name management early. Shoulder usually finish idea officer responsibility the. Cold former section many increase away him building. Evening tough staff option."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
