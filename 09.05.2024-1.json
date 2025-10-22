@@ -1,0 +1,25 @@
+{
+    "name": "Michael Williams",
+    "age": 49,
+    "address": {
+        "street": "Lynch Villages",
+        "city": "Dillonland",
+        "state": "Arkansas",
+        "zip": "78166"
+    },
+    "contact": {
+        "phone": "+1-250-990-7322x7785",
+        "servicePhone": "800898902"
+    },
+    "birthday": "1976-08-08",
+    "ip": "149.11.118.140",
+    "foo": "bar",
+    "profile": {
+        "about": "Assume admit knowledge director along. Sort both culture hot author air suggest. Place break language bed.\nOnto mention face.\nAffect benefit guy certain.",
+        "bio": "Company military believe.\nProduce team free ball can list. Central national difficult off stop. Model form instead couple feel.\nRemain case play tend."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
