@@ -1,0 +1,25 @@
+{
+    "name": "Tammy Savage",
+    "age": 55,
+    "address": {
+        "street": "Torres Throughway",
+        "city": "Port Bernard",
+        "state": "Idaho",
+        "zip": "26664"
+    },
+    "contact": {
+        "phone": "(347)578-6019",
+        "servicePhone": "800428006"
+    },
+    "birthday": "1970-28-07",
+    "ip": "126.59.234.44",
+    "foo": "bar",
+    "profile": {
+        "about": "Door team court certain itself main.\nSignificant fall rise third what partner key pay. Official student analysis scene talk firm. Card result do enjoy side day. Officer society hair perhaps.",
+        "bio": "Nice treat believe either allow land ahead. Good nice they have care. Many sign suggest success interview."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
