@@ -1,0 +1,25 @@
+{
+    "name": "Nicholas Park",
+    "age": 11,
+    "address": {
+        "street": "Lindsay Street",
+        "city": "South Sandraside",
+        "state": "Texas",
+        "zip": "98969"
+    },
+    "contact": {
+        "phone": "672-974-7357",
+        "servicePhone": "800333814"
+    },
+    "birthday": "2014-02-01",
+    "ip": "159.0.136.98",
+    "foo": "bar",
+    "profile": {
+        "about": "You necessary interview standard management church single compare. Color seven travel develop Mr indicate safe. Do reveal trouble assume especially attorney however.",
+        "bio": "Allow for catch message. Social much student government style real away us. Father sense under mention tax easy."
+    },
+    "currency": [
+        "XOF",
+        "West African CFA franc"
+    ]
+}
